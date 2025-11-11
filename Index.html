@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>دللي قطتكِ مع Kit & Kaboodle | تغذية رائعة وراحة بالك!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css?family=Tajawal:400,700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin:0; font-family:'Tajawal',Arial,sans-serif;
+      background: radial-gradient(circle at 75% 10%, #fde9ff 0%, #fff8ee 65%, #ffc2f3 100%);
+      color:#573677;
+    }
+    .landing-wrap {
+      max-width: 1040px; margin:2.3rem auto 1.3rem auto; background: #fff;
+      border-radius:36px; padding:0 0 2.4rem 0;
+      box-shadow:0 10px 40px #fbe2ff, 0 0 0 #fff;
+      position:relative;
+      overflow:hidden;
+    }
+    .header-flex {
+      display: flex; align-items: center; gap:2.5rem;
+      justify-content:center; background: linear-gradient(120deg, #f5e5ff 70%, #fff7fb 100%);
+      box-shadow:0 3px 30px #f7d5fd33;
+      border-radius:36px 36px 0 0; padding: 2.8rem 1.6rem 2.2rem 1.6rem; position:relative;
+    }
+    .product-visuals {
+      display: flex; flex-direction:column; align-items: center; gap:1.4rem;
+      min-width:270px; max-width:330px;
+    }
+    .product-visuals img {
+      width: 215px; border-radius:16px; background: #fff;
+      box-shadow:0 2px 18px #e9ceff;
+      margin-bottom:4px;
+    }
+    .spotlight {
+      width:112px;height:23px; margin:-10px auto 0 auto; background:radial-gradient(ellipse at center, #fadeff 55%, #fff0 100%); opacity:.6; border-radius:50%;
+    }
+    .main-slogan {
+      font-size:2.3rem;font-weight:900;color:#9f349e;line-height:1.23;margin-bottom:1.2rem;
+      text-shadow:0 2px 12px #f2e0fa;
+    }
+    .badge {
+      background:linear-gradient(90deg,#fd9fc3 25%,#ffe076 80%);
+      color:#792c86;font-weight:700;font-size:1.12rem;padding:.83rem 2.6rem;
+      border-radius:32px;margin-bottom:1.3rem;display: inline-block;
+    }
+    .highlight {
+      background:linear-gradient(90deg,#e5eeff 60%,#fad2f9 90%);
+      color:#ae4dbb;font-weight:700;padding:.5rem 1.7rem;border-radius:20px;margin:.8rem 0 .5rem 0;box-shadow:0 0 12px #ffe5ee;
+      display:inline-block;font-size:1.11rem;
+    }
+    .flavors {
+      display:flex;gap:1.15rem;justify-content:flex-start;margin:1rem 0 1.5rem 0;
+    }
+    .flavor-card {
+      background:#fdeaff;border-radius:18px;
+      box-shadow:0 0 9px #efdcfa22;
+      display:flex;flex-direction:column;align-items:center;
+      padding:.53rem .8rem .36rem .8rem;
+      min-width:63px;max-width:105px;font-size:.99rem;
+    }
+    .flavor-card img {width:30px; margin-bottom:6px;filter:drop-shadow(0 0 6px #fac6d7);}
+    .cta-box {margin:1.7rem 0 0 0;}
+    .cta-btn {
+      background: linear-gradient(90deg,#fd7eac 5%,#fae67d 94%);color:#fff;border:none;
+      border-radius:19px;font-weight:900;font-size:1.34rem;letter-spacing:1.2px;
+      box-shadow:0 2px 18px #fac6d7;padding:1.06rem 2.4rem;cursor:pointer;
+      margin:0 auto;display:block;
+      text-shadow:0 1px 9px #fbd3ff;
+      transition: background .17s,box-shadow .25s;
+    }
+    .cta-btn:hover {background:linear-gradient(90deg,#ffe076 25%,#fd9fc3 80%);color:#b2517e;}
+    .cta-desc {color:#ff88a7;font-size:1.13rem;text-align:center;margin-top:.3rem;}
+    .section {
+      margin:2.3rem auto 0 auto;background:linear-gradient(90deg,#fcf4fe 60%, #fff7fa 100%);
+      border-radius:17px;box-shadow:0 0 14px #f6dbfa22; padding:1.5rem 1.2rem;
+      max-width:87%;
+    }
+    .sec-title {
+      font-size:1.22rem;color:#a13e98;font-weight:900;background: #fbeffb;border-radius:8px;padding:.35rem .9rem;margin-bottom:.1rem;text-align:right;
+      border-right:4px solid #e1b8ee;box-shadow:0 1px 8px #ffe9ee;
+    }
+    .list {list-style:none;padding:0;}
+    .list li {padding:.42rem 0;font-size:1.08rem;border-bottom:1px dotted #eed8fd;}
+    .order-form-box {
+      background: linear-gradient(90deg,#f2e9fc 35%,#fff1fb 95%);
+      border-radius: 13px; box-shadow:0 0 8px #f7caff21;
+      padding: 1.2rem 2vw 1rem 2vw; margin:.2rem 0 0 0;
+      width:98%;
+    }
+    .order-form-label {
+      font-size:1.045rem; font-weight:700; color:#a858aa; margin:6px 0 1px 0;
+    }
+    .order-form input, .order-form select {
+      margin:.23rem 0 .8rem 0;padding:.51rem;border-radius:7px;border:1px solid #e6cffa;width:100%;
+      font-size:1rem;background:#fff8ee;transition: border-color .3s;
+    }
+    .order-form input:focus, .order-form select:focus {border:1.5px solid #fd7eac;}
+    .order-form button {width:100%;margin-top:.7rem;}
+    .methods-row {margin:.54rem 0;}
+    .pay-gateway { display: none; margin:1.07rem 0;}
+    .pay-gateway .cta-btn {
+      background:linear-gradient(90deg,#4aa769,#efc104);color:#fff;box-shadow:0 0 13px #edd0ef;
+    }
+    .pay-gateway .cta-btn:hover {background:linear-gradient(90deg,#ffe176,#4aa769);}
+    .pay-gateway-desc {color:#6b466e;font-size:.98rem;margin-top:.47rem;}
+    .comments-section {
+      background: linear-gradient(90deg,#fcf2fe 40%,#fff8ee 100%);
+      border-radius: 14px; padding: 1.3rem 1vw 1.2rem 1vw;
+      box-shadow:0 0 10px #f1cae9; margin:2.2rem auto 0 auto; max-width:90%;
+    }
+    .comment {background: linear-gradient(90deg,#f4e2fa 60%, #fff8ee 100%);
+      border-radius:9px; margin: .6rem 0; padding: 1rem;
+      border-right: 4px solid #b35a98; box-shadow: 0 2px 12px #f9a1bc22;font-size:1.08rem;}
+    .comment .name { font-weight:bold; color:#e569a1;}
+    .comment .time {font-size:.97em;color:#bbb;float:left;}
+    .faq, .contact {margin-top:1.7rem;}
+    .contact {background: #fff4fa;border-radius:12px;padding: 1.1rem;
+      box-shadow:0 0 8px #fadbf3;font-size:1.01rem;}
+    .contact a {color:#e569a1;text-decoration:underline;}
+    @media(max-width:750px){
+      .header-flex{flex-direction:column;padding:1rem;}
+      .main-slogan{font-size:1.37rem;}
+      .landing-wrap{padding:0 0 .5rem 0;}
+      .section,.comments-section{max-width:99%;padding:.9rem;}
+      .product-visuals img{width:140px;}
+      .badge{font-size:.88rem;}
+    }
+  </style>
+  <script>
+    function addComment() {
+      var name = document.getElementById('cname').value.trim();
+      var text = document.getElementById('ctext').value.trim();
+      if(name && text) {
+        var commentList = document.getElementById('liveComments');
+        var date = new Date();
+        var now = date.toLocaleDateString('ar-DZ') + " " + date.toLocaleTimeString('ar-DZ',{hour:'2-digit',minute:'2-digit'});
+        var comment = document.createElement('div');
+        comment.className = 'comment';
+        comment.innerHTML = '<span class="name">' + name + '</span>: ' + text + '<span class="time">' + now + '</span>';
+        commentList.prepend(comment);
+        document.getElementById('cname').value = '';
+        document.getElementById('ctext').value = '';
+      }
+    }
+    function togglePayment() {
+      var payAlgeria = document.getElementById('payAlgeria');
+      var cibRadio = document.getElementById('cib');
+      payAlgeria.style.display = cibRadio && cibRadio.checked ? 'block' : 'none';
+    }
+    window.onload = function() {
+      document.querySelectorAll('input[name="payment"]').forEach(function(el) {
+        el.addEventListener('change', togglePayment);
+      });
+      togglePayment();
+    }
+  </script>
+</head>
+<body>
+<div class="landing-wrap">
+  <div class="header-flex">
+    <div class="product-visuals">
+      <img src="5803003646357212503.jpg" alt="عبوة Kit & Kaboodle">
+      <div class="spotlight"></div>
+      <img src="Generated-Image-November-11-2025-9_59AM.jpg" alt="قط سعيد مع Kit & Kaboodle" style="width:117px;border-radius:12px;margin-top: -12px;box-shadow:0 2px 11px #e7d0fa;">
+    </div>
+    <div style="flex:1;">
+      <div class="badge">A GREAT VALUE! | قيمة رائعة بسعر تنافسي</div>
+      <div class="main-slogan">دللي قطتكِ بأشهى مذاق وأعلى قيمة!</div>
+      <span class="highlight">استمتعي بأيام مريحة مع قطتكِ… التغذية المثالية والتوصيل والطلب بلمسة!</span>
+      <div class="flavors">
+        <div class="flavor-card"><img src="https://img.icons8.com/color/96/chicken.png"/><div>الدواجن</div></div>
+        <div class="flavor-card"><img src="https://img.icons8.com/color/96/liver.png"/><div>الكبد</div></div>
+        <div class="flavor-card"><img src="https://img.icons8.com/color/96/fish.png"/><div>سمك المحيط</div></div>
+      </div>
+      <div class="cta-box">
+        <button class="cta-btn" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'});">
+          اطلبي الآن وادفعي عند الاستلام أو إلكترونياً
+        </button>
+        <div class="cta-desc">كل الولايات، خدمة آمنة وسريعة | الدفع عند الاستلام أو إلكترونيًا</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section features">
+    <div class="sec-title">المزايا والخصائص</div>
+    <ul class="list">
+      <li>نظام تغذية شامل يدعم مناعة ونشاط قطتكِ</li>
+      <li>نكهات لذيذة: دواجن، كبد، سمك المحيط</li>
+      <li>حبيبات مقرمشة وتجربة مثالية للقطط الذواقة</li>
+      <li>عبوة اقتصادية (16 باوند) وسعر لا يقاوم</li>
+    </ul>
+  </div>
+
+  <div class="section" id="orderForm">
+    <div class="sec-title">اطلبي الآن | اختاري طريقة الدفع</div>
+    <div class="order-form-box">
+      <form>
+        <div class="order-form-label">اسمكِ الكامل:</div>
+        <input type="text" placeholder="اكتبي اسمكِ" required>
+        <div class="order-form-label">رقم الهاتف:</div>
+        <input type="tel" placeholder="رقم واتساب أو هاتف" required>
+        <div class="order-form-label">الولاية / المدينة:</div>
+        <input type="text" placeholder="اكتبي ولايتكِ أو مدينتكِ" required>
+        <div class="order-form-label">عدد العبوات:</div>
+        <select>
+          <option>1 عبوة</option>
+          <option>2 عبوتين</option>
+          <option>3 عبوات</option>
+          <option>4 عبوات أو أكثر</option>
+        </select>
+        <div class="order-form-label methods-row">طريقة الدفع:</div>
+        <input type="radio" id="cod" name="payment" value="cod" checked>
+        <label for="cod">الدفع عند الاستلام</label>
+        <input type="radio" id="cib" name="payment" value="cib">
+        <label for="cib">الدفع إلكترونيًا (CIB | Edahabia)</label>
+        <div id="payAlgeria" class="pay-gateway">
+          <button class="cta-btn" type="button">
+            دفع الآن عبر CIB أو Edahabia
+            <img src="https://www.cibweb.dz/Content/images/cib.png" alt="CIB" style="width:36px;vertical-align:middle;">
+          </button>
+          <div class="pay-gateway-desc">يتم التوجيه لبوابة الدفع الجزائرية لإتمام العملية بأمان.</div>
+        </div>
+        <button class="cta-btn" type="submit">أكملي الطلب</button>
+      </form>
+      <div style="color:#ea69ad;margin-top:.7rem;font-size:1rem;">
+        📦 سنتواصل معكِ لتأكيد الطلب وخدمة التوصيل لأي ولاية!
+      </div>
+    </div>
+  </div>
+
+  <div class="comments-section">
+    <div class="sec-title">تجارب الزبونات وتعليقاتهن الحية 🐾</div>
+    <div id="liveComments">
+      <div class="comment"><span class="name">فاطمة من العاصمة</span>: القطتي لولو صارت متحمسة وقت الماكلة! <span class="time">11/11/2025 09:40</span></div>
+      <div class="comment"><span class="name">نوال من قسنطينة</span>: أحببت الأسعار وخدمة الدفع عند الاستلام سهلة وسريعة 👌 <span class="time">11/11/2025 09:31</span></div>
+      <div class="comment"><span class="name">سهام من وهران</span>: جودة باهرة والشحن في التوقيت، شكراً Kit & Kaboodle! <span class="time">11/11/2025 09:20</span></div>
+    </div>
+    <div style="margin:1rem 0 .5rem 0; color:#b35a98;">اتركي رأيك أو تعليقكِ:</div>
+    <input id="cname" type="text" placeholder="اسمكِ" style="width: 35%; padding:.6rem; border-radius:7px;border:1px solid #aaa;">
+    <input id="ctext" type="text" placeholder="تعليقكِ أو تجربتكِ" style="width: 60%; padding:.6rem; border-radius:7px;border:1px solid #aaa;">
+    <button onclick="addComment()" class="cta-btn" type="button" style="width:90%;margin-top:.5rem;">إرسال التعليق</button>
+  </div>
+
+  <div class="section faq">
+    <div class="sec-title">الأسئلة الشائعة</div>
+    <ul class="list">
+      <li><b>كمية التغذية اليومية؟</b> حسب وزن القط: عادة 40 - 80 غرام يومياً.</li>
+      <li><b>مناسب لكل الأعمار؟</b> نعم، التركيبة صحية لكل القطط البالغة.</li>
+      <li><b>طرق الدفع؟</b> الدفع عند الاستلام أو إلكترونياً.</li>
+    </ul>
+  </div>
+
+  <div class="contact">
+    <div class="sec-title">للتواصل وطلب سريع:</div>
+    <div>واتساب/هاتف: <a href="tel:06661337523">0666 133 7523</a></div>
+    <div>أو عبر <a href="https://wa.me/2136661337523">الواتساب مباشرة - اضغطي هنا</a></div>
+  </div>
+</div>
+</body>
+</html>
